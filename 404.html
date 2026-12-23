@@ -1,0 +1,9 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>페이지 이동</title></head><body style="font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;text-align:center;padding:60px 20px;color:#3a1b24">
+<h2>페이지를 찾을 수 없어요</h2><p><a href="https://pengsmusic.netlify.app/">펭스 뮤직으로 돌아가기</a></p>
+<script>
+(function(){
+var m=location.pathname.match(/\/pengs-links\/(shop|travel)\/(\d+(?:-\d+)?)\/?$/);
+if(m){location.replace('/pengs-links/'+m[1]+'/#n-'+m[2]);}
+})();
+</script></body></html>
