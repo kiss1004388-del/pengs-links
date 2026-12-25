@@ -39,7 +39,7 @@ h1{font-size:20px;text-align:center;margin:6px 0 4px}.bio{color:#5c7564;text-ali
 @keyframes mq{from{transform:translateX(0)}to{transform:translateX(-100%)}}
 @media (prefers-reduced-motion:reduce){.hs,.trk{animation:none}.mq span{animation:none;padding-left:0;white-space:normal}.mq{text-align:center;white-space:normal;padding:7px 12px}}
 </style>
-<div class="mq"><span>📢 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있어요.</span></div>
+<div class="mq"><span>📢 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있어요.</span></div><!-- 12-26 대표님: 쿠팡 안내 아래 알리 안내 따로 -->
 <div class="w">
 <div class="hero"><div class="hs on" style="background-image:url('img/141-1.jpg?v=1798200341111')"></div><div class="hs" style="background-image:url('img/141-2.jpg?v=1798200341115')"></div><div class="hs" style="background-image:url('img/141-3.jpg?v=1798200341121')"></div><div class="hs" style="background-image:url('img/140-1.jpg?v=1798198106580')"></div><div class="hs" style="background-image:url('img/140-2.jpg?v=1798198106586')"></div><div class="ht"><h1>펭스네 여행지 정보통</h1><p class="bio">영상 속 숙소·여행지를 번호로 찾아보세요</p></div></div>
 
@@ -450,6 +450,7 @@ h1{font-size:20px;text-align:center;margin:6px 0 4px}.bio{color:#5c7564;text-ali
 <div class="tx"><b>오키나와 여행</b></div></a><a class="it" id="n-01" data-q="01 후쿠오카 여행 " href="https://link.coupang.com/a/iE3Xzl0X36" rel="nofollow noopener" target="_blank">
 <span class="no">01</span><img loading="lazy" src="img/01.jpg?v=1796717402795" alt="">
 <div class="tx"><b>후쿠오카 여행</b></div></a></div>
+
 <p class="empty" id="em">찾는 게 없어요. 번호를 다시 확인해 주세요 🙏</p>
 
 </div>
@@ -458,5 +459,6 @@ h1{font-size:20px;text-align:center;margin:6px 0 4px}.bio{color:#5c7564;text-ali
 (function(){var q=document.getElementById("q"),its=[].slice.call(document.querySelectorAll(".it")),em=document.getElementById("em");
 function f(){var v=(q.value||"").trim().toLowerCase(),n=0;its.forEach(function(a){var ok=!v||(/^\d+(-\d+)?$/.test(v)?a.id==="n-"+v||a.id.indexOf("n-"+v+"-")===0:a.dataset.q.indexOf(v)>=0);a.style.display=ok?"":"none";if(ok)n++});em.style.display=n?"none":"block"}
 if(q){q.addEventListener("input",f)}
+var pk=document.getElementById("pk");if(pk){document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-ali]");if(a){e.preventDefault();var i=a.querySelector("img"),im=pk.querySelector("img");im.style.display=i?"":"none";if(i)im.src=i.src;pk.querySelector("b").textContent=a.querySelector("b").textContent;pk.querySelector(".c").href=a.href;pk.querySelector(".a").href=a.dataset.ali;pk.classList.add("on")}else if(e.target===pk||e.target.closest("#pk button,#pk a"))pk.classList.remove("on")});document.addEventListener("keydown",function(e){if(e.key==="Escape")pk.classList.remove("on")})}
 var h=""||(location.hash.match(/^#n-(.+)/)||[])[1];if(h){var el=document.getElementById("n-"+h);if(el){el.classList.add("hl");setTimeout(function(){el.scrollIntoView({block:"center"})},50)}}})();
 </script></html>

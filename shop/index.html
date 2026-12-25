@@ -39,7 +39,7 @@ h1{font-size:20px;text-align:center;margin:6px 0 4px}.bio{color:#8f6470;text-ali
 @keyframes mq{from{transform:translateX(0)}to{transform:translateX(-100%)}}
 @media (prefers-reduced-motion:reduce){.hs,.trk{animation:none}.mq span{animation:none;padding-left:0;white-space:normal}.mq{text-align:center;white-space:normal;padding:7px 12px}}
 </style>
-<div class="mq"><span>📢 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있어요.</span></div>
+<div class="mq"><span>📢 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있어요.</span></div><div class="mq"><span>🧡 알리익스프레스 링크로 구매하시면 제휴 활동에 따라 일정액의 수수료를 제공받을 수 있어요.</span></div><!-- 12-26 대표님: 쿠팡 안내 아래 알리 안내 따로 -->
 <div class="w">
 <div class="hero strip"><div class="trk"><img src="img/400.jpg?v=1797644543822" alt="" loading="lazy"><img src="img/399.jpg?v=1797578660455" alt="" loading="lazy"><img src="img/398.jpg?v=1797577131500" alt="" loading="lazy"><img src="img/397.jpg?v=1797558426032" alt="" loading="lazy"><img src="img/396.jpg?v=1797496931764" alt="" loading="lazy"><img src="img/395.jpg?v=1797453998518" alt="" loading="lazy"><img src="img/394.jpg?v=1797370731916" alt="" loading="lazy"><img src="img/393.jpg?v=1797288012457" alt="" loading="lazy"><img src="img/392.jpg?v=1797284191569" alt="" loading="lazy"><img src="img/391.jpg?v=1797172271859" alt="" loading="lazy"><img src="img/400.jpg?v=1797644543822" alt="" loading="lazy"><img src="img/399.jpg?v=1797578660455" alt="" loading="lazy"><img src="img/398.jpg?v=1797577131500" alt="" loading="lazy"><img src="img/397.jpg?v=1797558426032" alt="" loading="lazy"><img src="img/396.jpg?v=1797496931764" alt="" loading="lazy"><img src="img/395.jpg?v=1797453998518" alt="" loading="lazy"><img src="img/394.jpg?v=1797370731916" alt="" loading="lazy"><img src="img/393.jpg?v=1797288012457" alt="" loading="lazy"><img src="img/392.jpg?v=1797284191569" alt="" loading="lazy"><img src="img/391.jpg?v=1797172271859" alt="" loading="lazy"></div><div class="ht"><h1>펭스네 꿀템</h1><p class="bio">영상 속 제품을 번호로 찾아보세요</p></div></div>
 
@@ -836,6 +836,7 @@ h1{font-size:20px;text-align:center;margin:6px 0 4px}.bio{color:#8f6470;text-ali
 <div class="tx"><b>2. 신형 과일 깎이</b></div></a><a class="it" id="n-001" data-q="001 1. 전동 웨건 " href="https://link.coupang.com/a/fxNuXxGOkK" rel="nofollow noopener" target="_blank">
 <span class="no">001</span><img loading="lazy" src="img/001.jpg?v=1796717721908" alt="">
 <div class="tx"><b>1. 전동 웨건</b></div></a></div>
+
 <p class="empty" id="em">찾는 게 없어요. 번호를 다시 확인해 주세요 🙏</p>
 
 </div>
@@ -844,5 +845,6 @@ h1{font-size:20px;text-align:center;margin:6px 0 4px}.bio{color:#8f6470;text-ali
 (function(){var q=document.getElementById("q"),its=[].slice.call(document.querySelectorAll(".it")),em=document.getElementById("em");
 function f(){var v=(q.value||"").trim().toLowerCase(),n=0;its.forEach(function(a){var ok=!v||(/^\d+(-\d+)?$/.test(v)?a.id==="n-"+v||a.id.indexOf("n-"+v+"-")===0:a.dataset.q.indexOf(v)>=0);a.style.display=ok?"":"none";if(ok)n++});em.style.display=n?"none":"block"}
 if(q){q.addEventListener("input",f)}
+var pk=document.getElementById("pk");if(pk){document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-ali]");if(a){e.preventDefault();var i=a.querySelector("img"),im=pk.querySelector("img");im.style.display=i?"":"none";if(i)im.src=i.src;pk.querySelector("b").textContent=a.querySelector("b").textContent;pk.querySelector(".c").href=a.href;pk.querySelector(".a").href=a.dataset.ali;pk.classList.add("on")}else if(e.target===pk||e.target.closest("#pk button,#pk a"))pk.classList.remove("on")});document.addEventListener("keydown",function(e){if(e.key==="Escape")pk.classList.remove("on")})}
 var h=""||(location.hash.match(/^#n-(.+)/)||[])[1];if(h){var el=document.getElementById("n-"+h);if(el){el.classList.add("hl");setTimeout(function(){el.scrollIntoView({block:"center"})},50)}}})();
 </script></html>
