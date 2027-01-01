@@ -292,7 +292,7 @@
     });
   }
   var CHAT={
-    base:'https://saju-nara.netlify.app',
+    base:(location.hostname==='pengshub.netlify.app'?'':'https://saju-nara.netlify.app'),
     site:'pengsmusic',
     key:'pgs_chat_v1_pengsmusic',
     pollMs:15000,
